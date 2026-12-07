@@ -19,4 +19,4 @@ How to Use:
 - Open RhythmiX.ipynb in Google Colab or Jupyter Notebook.
 - Run the notebook and generate MIDI music!
 
->Read the Published Research Paper now - https://www.ijisrt.com/rhythmix-lstm-based-music-synthesizer
+>Read the Published Research Paper now - [RhythMix](https://www.ijisrt.com/rhythmix-lstm-based-music-synthesizer)
